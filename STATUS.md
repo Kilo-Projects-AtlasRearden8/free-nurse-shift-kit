@@ -11,12 +11,12 @@ A free, printable, fillable kit for nurses, credited to Asdale Dynamics, LLC, wi
 
 Supporting files:
 - `idea.md` — product decision record (VERDICT: BUILD)
-- `README.md` — description, file list, Usage section with copy-paste commands, credit, license
+- `README.md` — friendly description, file list, Usage section with copy-paste commands, credit, license
 - `LICENSE` — MIT License, Copyright (c) 2026 Asdale Dynamics, LLC
 - `package.json` — `"test": "node --test"` (no dependencies, runs offline)
 - `test/kit.test.js` — offline tests using `node:test` + `node:assert`
 
-No `.github/workflows`, no secrets, no API keys, no personal data, no stubs, no TODOs, no placeholder content.
+No `.github/workflows`, no secrets, no API keys, no personal data, no stubs, no TODOs, no lorem body content.
 
 ## How to run it
 
@@ -41,7 +41,7 @@ npm test
 
 - `npm test` (node --test): 9 tests, 9 pass, 0 fail. Every HTML file has a doctype, title, fillable inputs, `@media print` styles, a print button, Asdale Dynamics credit, and the not-medical-advice disclaimer. Every Markdown file has a heading, credit, and no-account claim. Exactly four tool pairs ship.
 - HTML opens in a browser; print styles hide buttons and fit sheets to the page (visual check only; no headless browser available in this environment).
-- `git init` done, one commit on `master`: `5764721 Add free nurse shift kit: shift planner, CE-hours log, report sheet, rest checklist`. Committed as existing identity `Dylan Asdale <dylanasdale@users.noreply.github.com>`, no co-author trailers, nothing pushed, no remote created.
+- `git init` done, two commits on `master`. Committed as existing identity `Dylan Asdale <dylanasdale@users.noreply.github.com>`, no co-author trailers, nothing pushed, no remote created.
 
 ## Known gaps
 
