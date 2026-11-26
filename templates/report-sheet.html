@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nurse Report Sheet (SBAR) — Asdale Dynamics, LLC</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11pt; color: #111; line-height: 1.4; margin: 2cm; }
+  .header { border-bottom: 3px solid #0b5ed7; padding-bottom: 8px; margin-bottom: 14px; }
+  .header h1 { font-size: 16pt; margin: 0 0 4px 0; }
+  .header p { margin: 0; font-size: 9pt; color: #555; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-bottom: 12px; }
+  .grid > div { border: 1px solid #888; padding: 6px 8px; font-size: 10.5pt; }
+  .grid label { font-weight: 700; display: block; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; color: #0b5ed7; }
+  input.fill, textarea.fill, select.fill { width: 100%; border: 1px solid #999; border-radius: 3px; padding: 3px 4px; font: inherit; box-sizing: border-box; }
+  input.fill::placeholder, textarea.fill::placeholder { color: #aaa; }
+  textarea.fill { min-height: 64px; resize: vertical; }
+  .full { grid-column: 1 / -1; }
+  .section { border: 1px solid #888; padding: 6px 8px; margin-bottom: 10px; font-size: 10.5pt; }
+  .section-title { font-weight: 700; font-size: 10pt; text-transform: uppercase; letter-spacing: 0.5px; color: #0b5ed7; margin-bottom: 4px; display: block; }
+  .blanks { font-style: italic; color: #555; margin-top: 8px; }
+  .actions { margin-top: 10px; text-align: center; }
+  button { font: inherit; padding: 5px 14px; background: #0b5ed7; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+  button:hover { background: #0a53bd; }
+  .no-print { display: block; }
+  @media print {
+    body { margin: 1.4cm; font-size: 10pt; }
+    .no-print { display: none !important; }
+    input.fill, textarea.fill, select.fill { border: none; background: transparent !important; box-shadow: none; }
+    .grid, .section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Nurse Report Sheet — SBAR Handoff</h1>
+  <p>Free printable fillable tool &middot; Credit Asdale Dynamics, LLC &middot; Not medical advice</p>
+</div>
+
+<form>
+  <p><label>Patient name: <input class="fill" name="patient" placeholder="Full name"></label>
+     <label>Room / bed: <input class="fill" name="room" placeholder="e.g. 312-B"></label>
+     <label>Date / shift: <input class="fill" name="shift" placeholder="e.g. 11/26 Nights"></label></p>
+
+  <div class="grid">
+    <div>
+      <label>Allergies</label>
+      <input class="fill" name="allergies" placeholder="NKDA or list">
+    </div>
+    <div>
+      <label>Code status</label>
+      <select class="fill" name="code"><option>Full code</option><option>DNR</option><option>DNI</option><option>Other</option></select>
+    </div>
+    <div>
+      <label>Isolation / precautions</label>
+      <input class="fill" name="iso" placeholder="None or type">
+    </div>
+    <div class="full">
+      <label>Primary diagnosis / admitting reason</label>
+      <input class="fill" name="dx" placeholder="Primary dx">
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-title">S — Situation</span>
+    <textarea class="fill" name="situation" placeholder="Current status, code status, reason for call"></textarea>
+  </div>
+
+  <div class="section">
+    <span class="section-title">B — Background</span>
+    <textarea class="fill" name="background" placeholder="History, admissions, relevant events"></textarea>
+  </div>
+
+  <div class="section">
+    <span class="section-title">A — Assessment</span>
+    <textarea class="fill" name="assessment" placeholder="Vitals, mental status, pain, key findings"></textarea>
+  </div>
+
+  <div class="section">
+    <span class="section-title">R — Recommendation / to-dos</span>
+    <textarea class="fill" name="recommendation" placeholder="Orders pending, labs, meds due, follow-ups"></textarea>
+  </div>
+
+  <div class="grid">
+    <div class="full">
+      <label>Active medications (name, dose, route, time due)</label>
+      <textarea class="fill" name="meds" rows="3"></textarea>
+    </div>
+    <div class="full">
+      <label>Lines, tubes, drains, devices</label>
+      <input class="fill" name="devices" placeholder="e.g. saline lock, Foley">
+    </div>
+  </div>
+
+  <div class="actions no-print">
+    <button type="button" onclick="window.print()">Print this report sheet</button>
+  </div>
+</form>
+
+<p class="blanks">Fill in the blanks above, then print (Ctrl+P) or save as PDF. Handle per your facility's privacy policy. No account needed.</p>
+
+</body>
+</html>

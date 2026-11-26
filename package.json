@@ -1,0 +1,10 @@
+{
+  "name": "free-nurse-shift-kit",
+  "version": "1.0.0",
+  "description": "Free printable, fillable kit for nurses: shift planner, CE-hours log, report sheet, and rest checklist. Credit Asdale Dynamics, LLC.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
